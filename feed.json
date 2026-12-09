@@ -2,44 +2,44 @@
   "cameras": [
    {
       "id": "1",
-      "name": "TVM",
-      "url": "http://192.168.1.169:8001/1:0:1:4270:12E:2114:EEEE0000:0:0:0:",
-      "type": "TS",
+      "name": "hulhumale",
+      "url": "https://kaani.io/live/c7c283cbe058b/index.m3u8",
+      "type": "hls",
       "group": "Local"
     },
      {
       "id": "2",
-      "name": "PSM NEWS",
-      "url": "http://192.168.1.169:8001/1:0:1:4274:12E:2114:EEEE0000:0:0:0:",
-      "type": "TS",
+      "name": "eydhafushi",
+      "url": "https://kaani.io/live/c1749cde3d7cd/index.m3u8",
+      "type": "hls",
       "group": "Local"
     },
     {
       "id": "3",
-      "name": "MMTV",
-      "url": "https://sendlive.online/hls/mmtv.m3u8",
+      "name": "Gan",
+      "url": "https://kaani.io/live/c3332a0422285/index.m3u8",
       "type": "HLS",
       "group": "Local"
     },
     {
       "id": "4",
-      "name": "VTV",
-      "url": "http://192.168.1.169:8001/1:0:1:426E:12E:2114:EEEE0000:0:0:0:",
-      "type": "TS",
+      "name": "Dhangethi",
+      "url": "https://kaani.io/live/c09580a7e124c/index.m3u8",
+      "type": "HLS",
       "group": "Local"
     },
     {
       "id": "5",
-      "name": "CH13",
-      "url": "http://192.168.1.169:8001/1:0:1:426B:12E:2114:EEEE0000:0:0:0:",
-      "type": "TS",
+      "name": "male",
+      "url": "https://kaani.io/live/cef0613c3796f/index.m3u8",
+      "type": "HLS",
       "group": "Local"
     },
     {
       "id": "6",
-      "name": "RAAJJE TV",
-      "url": "http://192.168.1.169:8001/1:0:1:4271:12E:2114:EEEE0000:0:0:0:",
-      "type": "TS",
+      "name": "Hiyaa Flat Park",
+      "url": "https://sunplay-cdn.bitratelabs.com/live/sstv_extra/hiyaa1/index.m3u8",
+      "type": "HLS",
       "group": "NEWS"
     },
     {
