@@ -2,35 +2,35 @@
   "cameras": [
    {
       "id": "1",
-      "name": "hulhumale",
+      "name": "",
       "url": "https://kaani.io/live/c7c283cbe058b/index.m3u8",
       "type": "hls",
       "group": "Local"
     },
      {
       "id": "2",
-      "name": "eydhafushi",
+      "name": "",
       "url": "https://kaani.io/live/c1749cde3d7cd/index.m3u8",
       "type": "hls",
       "group": "Local"
     },
     {
       "id": "3",
-      "name": "Gan",
+      "name": "",
       "url": "https://kaani.io/live/c3332a0422285/index.m3u8",
       "type": "HLS",
       "group": "Local"
     },
     {
       "id": "4",
-      "name": "Dhangethi",
+      "name": "",
       "url": "https://kaani.io/live/c09580a7e124c/index.m3u8",
       "type": "HLS",
       "group": "Local"
     },
     {
       "id": "5",
-      "name": "male",
+      "name": "",
       "url": "https://kaani.io/live/cef0613c3796f/index.m3u8",
       "type": "HLS",
       "group": "Local"
